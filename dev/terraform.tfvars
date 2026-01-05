@@ -1,0 +1,6 @@
+rgname                 = "dev-nate-rg"
+service_principal_name = "dev-nate-spn"
+keyvault_name          = "dev-nate-kv-101"
+SUB_ID = ""
+cluster_name = "dev-k8s-cluster"
+node_pool_name = "devnp"
